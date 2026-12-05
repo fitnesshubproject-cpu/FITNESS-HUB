@@ -1,5 +1,4 @@
 # FITNESS-HUB
-# Bakery Website
 ## A WEBSITE FOR GYM OWNERS THAT CAN HELP THEM MANAGE THEIR GYM MORE EFFECIENTLY
 A simple bakery website developed using HTML and CSS.
 ## Technologies Used
