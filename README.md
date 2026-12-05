@@ -7,4 +7,4 @@ A simple bakery website developed using HTML and CSS.
 ## Group Members
 1.Ahmad (f26-0017)
 2.Zeeshan (26F-0052)
-3.Zain (26F-0031)
+3.Muhammad Zain (26F-0031)
